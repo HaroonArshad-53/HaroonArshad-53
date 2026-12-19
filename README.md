@@ -27,10 +27,10 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[████░░░░░░░░░░░░░░░░] 19% — 19 merged · 16 in review · 81 to go
+[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 13 in review · 78 to go
 ```
 
-#### ✅ Merged (19)
+#### ✅ Merged (22)
 
 | PR | What it is |
 |----|------------|
@@ -53,16 +53,16 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #18075](https://github.com/projectdiscovery/nuclei-templates/pull/18075) | CapRover exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #18092](https://github.com/projectdiscovery/nuclei-templates/pull/18092) | Hasura GraphQL Console exposed panel template (lab-validated against the real app) |
 | [nuclei-templates #18107](https://github.com/projectdiscovery/nuclei-templates/pull/18107) | Duplicati exposed panel template (lab-validated against the real app from source) |
-#### 🔎 In review (16)
+| [nuclei-templates #17898](https://github.com/projectdiscovery/nuclei-templates/pull/17898) | Firefly III exposed login panel template (structural markers, validated against the live demo) |
+| [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
+| [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
+#### 🔎 In review (13)
 
 | PR | What it is |
 |----|------------|
 | [SigmaHQ/sigma #6670](https://github.com/SigmaHQ/sigma/pull/6670) | Sigma rule — M365 Exchange mailbox permission grants detection (T1098.002, Add-MailboxPermission) |
-| [nuclei-templates #17898](https://github.com/projectdiscovery/nuclei-templates/pull/17898) | Firefly III exposed login panel template (structural markers, validated against the live demo) |
 | [SigmaHQ/sigma #6623](https://github.com/SigmaHQ/sigma/pull/6623) | Sigma rule — Entra ID device creation detection (T1078.004, 'Add device' audit operation) |
 | [SigmaHQ/sigma #6618](https://github.com/SigmaHQ/sigma/pull/6618) | Sigma rule — M365 mailbox items accessed via legacy email protocol (T1114.002, remote email collection) |
-| [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
-| [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [SigmaHQ/sigma #6510](https://github.com/SigmaHQ/sigma/pull/6510) | Auditd Sigma rule — systemd timer persistence detection (T1053.006) |
 | [SigmaHQ/sigma #6511](https://github.com/SigmaHQ/sigma/pull/6511) | Sigma rule — Entra ID user creation detection (T1136.003, cloud account creation) |
 | [SigmaHQ/sigma #6513](https://github.com/SigmaHQ/sigma/pull/6513) | Sigma rule — Entra break-glass account sign-in detection (T1078) |
