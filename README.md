@@ -27,7 +27,7 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 13 in review · 78 to go
+[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 23 in review · 78 to go
 ```
 
 #### ✅ Merged (22)
@@ -56,10 +56,20 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17898](https://github.com/projectdiscovery/nuclei-templates/pull/17898) | Firefly III exposed login panel template (structural markers, validated against the live demo) |
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
-#### 🔎 In review (13)
+#### 🔎 In review (23)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
+| [nuclei-templates #18559](https://github.com/projectdiscovery/nuclei-templates/pull/18559) | Gatus status-page panel template (validated against the maintainer's public instance) |
+| [nuclei-templates #18560](https://github.com/projectdiscovery/nuclei-templates/pull/18560) | Coder exposed panel template (validated against a configured local install) |
+| [nuclei-templates #18561](https://github.com/projectdiscovery/nuclei-templates/pull/18561) | Logto Admin Console panel template (validated against a real local install) |
+| [nuclei-templates #18562](https://github.com/projectdiscovery/nuclei-templates/pull/18562) | HashiCorp Boundary admin console panel template (validated against a real local install) |
+| [SigmaHQ/sigma #6801](https://github.com/SigmaHQ/sigma/pull/6801) | Sigma rule — Entra ID guest user invite success detection (T1078.004) |
+| [SigmaHQ/sigma #6802](https://github.com/SigmaHQ/sigma/pull/6802) | Sigma rule — M365 Exchange transport rule creation detection (T1114.003, New-TransportRule) |
+| [SigmaHQ/sigma #6803](https://github.com/SigmaHQ/sigma/pull/6803) | Sigma rule — user added to any Entra ID group (T1098.003; also proves a typo in the shipped CA-scoped rule) |
+| [SigmaHQ/sigma #6804](https://github.com/SigmaHQ/sigma/pull/6804) | Sigma rule — GCP service account key creation detection (T1098.001, CreateServiceAccountKey) |
+| [SigmaHQ/sigma #6805](https://github.com/SigmaHQ/sigma/pull/6805) | Sigma rule — M365 SharePoint anonymous sharing link creation (T1567.002, AnonymousLinkCreated) |
 | [SigmaHQ/sigma #6670](https://github.com/SigmaHQ/sigma/pull/6670) | Sigma rule — M365 Exchange mailbox permission grants detection (T1098.002, Add-MailboxPermission) |
 | [SigmaHQ/sigma #6623](https://github.com/SigmaHQ/sigma/pull/6623) | Sigma rule — Entra ID device creation detection (T1078.004, 'Add device' audit operation) |
 | [SigmaHQ/sigma #6618](https://github.com/SigmaHQ/sigma/pull/6618) | Sigma rule — M365 mailbox items accessed via legacy email protocol (T1114.002, remote email collection) |
