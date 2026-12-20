@@ -27,7 +27,7 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 23 in review · 78 to go
+[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 25 in review · 78 to go
 ```
 
 #### ✅ Merged (22)
@@ -56,10 +56,12 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17898](https://github.com/projectdiscovery/nuclei-templates/pull/17898) | Firefly III exposed login panel template (structural markers, validated against the live demo) |
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
-#### 🔎 In review (23)
+#### 🔎 In review (25)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18570](https://github.com/projectdiscovery/nuclei-templates/pull/18570) | Forgejo exposed panel template (validated against a real local install) |
+| [SigmaHQ/sigma #6810](https://github.com/SigmaHQ/sigma/pull/6810) | Sigma rule — credentials added to a service principal detection (T1098.001) |
 | [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
 | [nuclei-templates #18559](https://github.com/projectdiscovery/nuclei-templates/pull/18559) | Gatus status-page panel template (validated against the maintainer's public instance) |
 | [nuclei-templates #18560](https://github.com/projectdiscovery/nuclei-templates/pull/18560) | Coder exposed panel template (validated against a configured local install) |
