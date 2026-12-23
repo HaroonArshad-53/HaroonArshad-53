@@ -27,7 +27,7 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 18 in review · 74 to go
+[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 21 in review · 74 to go
 ```
 
 #### ✅ Merged (26)
@@ -61,10 +61,13 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (18)
+#### 🔎 In review (21)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18617](https://github.com/projectdiscovery/nuclei-templates/pull/18617) | Copyparty exposed panel template (validated against a real local install) |
+| [nuclei-templates #18618](https://github.com/projectdiscovery/nuclei-templates/pull/18618) | Nezha Monitoring exposed panel template (validated against a real local install) |
+| [nuclei-templates #18619](https://github.com/projectdiscovery/nuclei-templates/pull/18619) | Kopia exposed panel template (validated against a real local install) |
 | [SigmaHQ/sigma #6801](https://github.com/SigmaHQ/sigma/pull/6801) | Sigma rule — Entra ID guest user invite success detection (T1078.004) |
 | [SigmaHQ/sigma #6802](https://github.com/SigmaHQ/sigma/pull/6802) | Sigma rule — M365 Exchange transport rule creation detection (T1114.003, New-TransportRule) |
 | [SigmaHQ/sigma #6803](https://github.com/SigmaHQ/sigma/pull/6803) | Sigma rule — user added to any Entra ID group (T1098.003; also proves a typo in the shipped CA-scoped rule) |
