@@ -27,13 +27,17 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[████░░░░░░░░░░░░░░░░] 22% — 22 merged · 25 in review · 78 to go
+[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 18 in review · 74 to go
 ```
 
-#### ✅ Merged (22)
+#### ✅ Merged (26)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18562](https://github.com/projectdiscovery/nuclei-templates/pull/18562) | HashiCorp Boundary admin console panel template (validated against a real local install) |
+| [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
+| [nuclei-templates #18570](https://github.com/projectdiscovery/nuclei-templates/pull/18570) | Forgejo exposed panel template (validated against a real local install) |
+| [nuclei-templates #18561](https://github.com/projectdiscovery/nuclei-templates/pull/18561) | Logto Admin Console panel template (validated against a real local install) |
 | [nuclei-templates #17396](https://github.com/projectdiscovery/nuclei-templates/pull/17396) | CVE-2026-91136 — Divi Plus unauthenticated file read (CVSS 7.5) |
 | [MISP/misp-objects #548](https://github.com/MISP/misp-objects/pull/548) | `prompt-injection-observation` object template for AI-security incidents |
 | [nuclei-templates #17428](https://github.com/projectdiscovery/nuclei-templates/pull/17428) | CVE-2026-49772 — The Events Calendar blind SQL injection (lab-validated) |
@@ -56,17 +60,11 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17898](https://github.com/projectdiscovery/nuclei-templates/pull/17898) | Firefly III exposed login panel template (structural markers, validated against the live demo) |
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
-#### 🔎 In review (25)
+
+#### 🔎 In review (18)
 
 | PR | What it is |
 |----|------------|
-| [nuclei-templates #18570](https://github.com/projectdiscovery/nuclei-templates/pull/18570) | Forgejo exposed panel template (validated against a real local install) |
-| [SigmaHQ/sigma #6810](https://github.com/SigmaHQ/sigma/pull/6810) | Sigma rule — credentials added to a service principal detection (T1098.001) |
-| [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
-| [nuclei-templates #18559](https://github.com/projectdiscovery/nuclei-templates/pull/18559) | Gatus status-page panel template (validated against the maintainer's public instance) |
-| [nuclei-templates #18560](https://github.com/projectdiscovery/nuclei-templates/pull/18560) | Coder exposed panel template (validated against a configured local install) |
-| [nuclei-templates #18561](https://github.com/projectdiscovery/nuclei-templates/pull/18561) | Logto Admin Console panel template (validated against a real local install) |
-| [nuclei-templates #18562](https://github.com/projectdiscovery/nuclei-templates/pull/18562) | HashiCorp Boundary admin console panel template (validated against a real local install) |
 | [SigmaHQ/sigma #6801](https://github.com/SigmaHQ/sigma/pull/6801) | Sigma rule — Entra ID guest user invite success detection (T1078.004) |
 | [SigmaHQ/sigma #6802](https://github.com/SigmaHQ/sigma/pull/6802) | Sigma rule — M365 Exchange transport rule creation detection (T1114.003, New-TransportRule) |
 | [SigmaHQ/sigma #6803](https://github.com/SigmaHQ/sigma/pull/6803) | Sigma rule — user added to any Entra ID group (T1098.003; also proves a typo in the shipped CA-scoped rule) |
@@ -86,12 +84,15 @@ Road to 100 merged upstream PRs
 | [modelscan #390](https://github.com/protectai/modelscan/pull/390) | Settings version warning |
 | [velociraptor-sigma-rules #70](https://github.com/Velocidex/velociraptor-sigma-rules/pull/70) | 14 Sigma rules for Windows LOLBins execution |
 <details>
-<summary><b>Closed — and what I learned from them (6)</b></summary>
+<summary><b>Closed — and what I learned from them (9)</b></summary>
 
 <br/>
 
 | PR | What happened |
 |----|---------------|
+| [nuclei-templates #18559](https://github.com/projectdiscovery/nuclei-templates/pull/18559) | Gatus panel — closed: duplicate of the existing gatus-detect.yaml tech-detect template; check tech-detect coverage by product name before building a panel |
+| [nuclei-templates #18560](https://github.com/projectdiscovery/nuclei-templates/pull/18560) | Coder panel — closed: duplicate of the existing coder-detect.yaml tech-detect template; same lesson as Gatus |
+| [SigmaHQ/sigma #6810](https://github.com/SigmaHQ/sigma/pull/6810) | Entra service-principal credentials rule — closed: synthetic-only evidence is not enough; Sigma rules need real logs from a trial tenant before submission |
 | [nuclei-templates #17899](https://github.com/projectdiscovery/nuclei-templates/pull/17899) | CVE-2026-109219 — closed: maintainer policy, no version-detection templates for non-KEV CVEs; future candidates need KEV status or a detection that proves the flaw, not the version |
 | [nuclei-templates #17421](https://github.com/projectdiscovery/nuclei-templates/pull/17421) | CVE-2026-102428 — closed: couldn't validate against a real setup, and I don't ship what I can't validate |
 | [nuclei-templates #17422](https://github.com/projectdiscovery/nuclei-templates/pull/17422) | CVE-2026-88854 — closed for the same reason; that lesson is now my standing rule |
