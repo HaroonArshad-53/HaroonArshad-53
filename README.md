@@ -27,7 +27,7 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 21 in review · 74 to go
+[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 23 in review · 74 to go
 ```
 
 #### ✅ Merged (26)
@@ -61,10 +61,12 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (21)
+#### 🔎 In review (23)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18644](https://github.com/projectdiscovery/nuclei-templates/pull/18644) | oauth2-proxy exposed panel template (validated against a real local install) |
+| [nuclei-templates #18645](https://github.com/projectdiscovery/nuclei-templates/pull/18645) | SurrealDB detection template (validated against a real local install) |
 | [nuclei-templates #18617](https://github.com/projectdiscovery/nuclei-templates/pull/18617) | Copyparty exposed panel template (validated against a real local install) |
 | [nuclei-templates #18618](https://github.com/projectdiscovery/nuclei-templates/pull/18618) | Nezha Monitoring exposed panel template (validated against a real local install) |
 | [nuclei-templates #18619](https://github.com/projectdiscovery/nuclei-templates/pull/18619) | Kopia exposed panel template (validated against a real local install) |
