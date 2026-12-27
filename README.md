@@ -27,13 +27,14 @@ I contribute where my day job skills transfer directly: detection engineering. E
 
 ```
 Road to 100 merged upstream PRs
-[█████░░░░░░░░░░░░░░░] 26% — 26 merged · 23 in review · 74 to go
+[█████░░░░░░░░░░░░░░░] 27% — 27 merged · 28 in review · 73 to go
 ```
 
-#### ✅ Merged (26)
+#### ✅ Merged (27)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18618](https://github.com/projectdiscovery/nuclei-templates/pull/18618) | Nezha Monitoring exposed panel template (validated against a real local install) |
 | [nuclei-templates #18562](https://github.com/projectdiscovery/nuclei-templates/pull/18562) | HashiCorp Boundary admin console panel template (validated against a real local install) |
 | [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
 | [nuclei-templates #18570](https://github.com/projectdiscovery/nuclei-templates/pull/18570) | Forgejo exposed panel template (validated against a real local install) |
@@ -61,14 +62,19 @@ Road to 100 merged upstream PRs
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (23)
+#### 🔎 In review (28)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18839](https://github.com/projectdiscovery/nuclei-templates/pull/18839) | Ryot exposed panel template (validated against a real local install) |
+| [nuclei-templates #18840](https://github.com/projectdiscovery/nuclei-templates/pull/18840) | LubeLogger exposed panel template (validated against a real local install) |
+| [nuclei-templates #18841](https://github.com/projectdiscovery/nuclei-templates/pull/18841) | Tinyauth exposed panel template (validated against a real local install) |
+| [nuclei-templates #18842](https://github.com/projectdiscovery/nuclei-templates/pull/18842) | Quickwit exposed panel template (validated against a real local install) |
+| [nuclei-templates #18843](https://github.com/projectdiscovery/nuclei-templates/pull/18843) | Warpgate exposed panel template (validated against a real local install) |
+| [nuclei-templates #18844](https://github.com/projectdiscovery/nuclei-templates/pull/18844) | Parca exposed panel template (validated against a real local install) |
 | [nuclei-templates #18644](https://github.com/projectdiscovery/nuclei-templates/pull/18644) | oauth2-proxy exposed panel template (validated against a real local install) |
 | [nuclei-templates #18645](https://github.com/projectdiscovery/nuclei-templates/pull/18645) | SurrealDB detection template (validated against a real local install) |
 | [nuclei-templates #18617](https://github.com/projectdiscovery/nuclei-templates/pull/18617) | Copyparty exposed panel template (validated against a real local install) |
-| [nuclei-templates #18618](https://github.com/projectdiscovery/nuclei-templates/pull/18618) | Nezha Monitoring exposed panel template (validated against a real local install) |
 | [nuclei-templates #18619](https://github.com/projectdiscovery/nuclei-templates/pull/18619) | Kopia exposed panel template (validated against a real local install) |
 | [SigmaHQ/sigma #6801](https://github.com/SigmaHQ/sigma/pull/6801) | Sigma rule — Entra ID guest user invite success detection (T1078.004) |
 | [SigmaHQ/sigma #6802](https://github.com/SigmaHQ/sigma/pull/6802) | Sigma rule — M365 Exchange transport rule creation detection (T1114.003, New-TransportRule) |
