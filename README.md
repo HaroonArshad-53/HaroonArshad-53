@@ -25,22 +25,25 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 
 <p align="center">
   <img src="https://img.shields.io/badge/Submitted-84-38BDF8?style=for-the-badge" alt="84 submitted"/>
-  <img src="https://img.shields.io/badge/Merged-27-22C55E?style=for-the-badge" alt="27 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-48-F59E0B?style=for-the-badge" alt="48 in review"/>
-  <img src="https://img.shields.io/badge/Closed-9-6B7280?style=for-the-badge" alt="9 closed"/>
+  <img src="https://img.shields.io/badge/Merged-30-22C55E?style=for-the-badge" alt="30 merged"/>
+  <img src="https://img.shields.io/badge/In%20review-44-F59E0B?style=for-the-badge" alt="44 in review"/>
+  <img src="https://img.shields.io/badge/Closed-10-6B7280?style=for-the-badge" alt="10 closed"/>
 </p>
 
 ```
 Road to 100 merged upstream PRs
-[█████░░░░░░░░░░░░░░░] 27% — 27 merged · 73 to go
+[██████░░░░░░░░░░░░░░] 30% — 30 merged · 70 to go
 ```
 
 Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content · CrowdSec hub · Prowler · Velociraptor · MISP** — detection content I can prove in a lab, not guesswork.
 
-#### ✅ Merged (27)
+#### ✅ Merged (30)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18840](https://github.com/projectdiscovery/nuclei-templates/pull/18840) | LubeLogger exposed panel template (validated against a real local install) |
+| [nuclei-templates #18842](https://github.com/projectdiscovery/nuclei-templates/pull/18842) | Quickwit exposed panel template (validated against a real local install) |
+| [nuclei-templates #18843](https://github.com/projectdiscovery/nuclei-templates/pull/18843) | Warpgate exposed panel template (validated against a real local install) |
 | [nuclei-templates #18618](https://github.com/projectdiscovery/nuclei-templates/pull/18618) | Nezha Monitoring exposed panel template (validated against a real local install) |
 | [nuclei-templates #18562](https://github.com/projectdiscovery/nuclei-templates/pull/18562) | HashiCorp Boundary admin console panel template (validated against a real local install) |
 | [nuclei-templates #18558](https://github.com/projectdiscovery/nuclei-templates/pull/18558) | Alist exposed panel template (validated against a real local install) |
@@ -69,7 +72,7 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (48)
+#### 🔎 In review (44)
 
 | PR | What it is |
 |----|------------|
@@ -95,10 +98,6 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #18876](https://github.com/projectdiscovery/nuclei-templates/pull/18876) | listmonk exposed panel template (validated against a real local install) |
 |----|------------|
 | [nuclei-templates #18839](https://github.com/projectdiscovery/nuclei-templates/pull/18839) | Ryot exposed panel template (validated against a real local install) |
-| [nuclei-templates #18840](https://github.com/projectdiscovery/nuclei-templates/pull/18840) | LubeLogger exposed panel template (validated against a real local install) |
-| [nuclei-templates #18841](https://github.com/projectdiscovery/nuclei-templates/pull/18841) | Tinyauth exposed panel template (validated against a real local install) |
-| [nuclei-templates #18842](https://github.com/projectdiscovery/nuclei-templates/pull/18842) | Quickwit exposed panel template (validated against a real local install) |
-| [nuclei-templates #18843](https://github.com/projectdiscovery/nuclei-templates/pull/18843) | Warpgate exposed panel template (validated against a real local install) |
 | [nuclei-templates #18844](https://github.com/projectdiscovery/nuclei-templates/pull/18844) | Parca exposed panel template (validated against a real local install) |
 | [nuclei-templates #18644](https://github.com/projectdiscovery/nuclei-templates/pull/18644) | oauth2-proxy exposed panel template (validated against a real local install) |
 | [nuclei-templates #18645](https://github.com/projectdiscovery/nuclei-templates/pull/18645) | SurrealDB detection template (validated against a real local install) |
