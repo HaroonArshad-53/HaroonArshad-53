@@ -24,9 +24,9 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 ### 🚀 Open source — the 100-PR road
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Submitted-74-38BDF8?style=for-the-badge" alt="74 submitted"/>
+  <img src="https://img.shields.io/badge/Submitted-84-38BDF8?style=for-the-badge" alt="84 submitted"/>
   <img src="https://img.shields.io/badge/Merged-27-22C55E?style=for-the-badge" alt="27 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-38-F59E0B?style=for-the-badge" alt="38 in review"/>
+  <img src="https://img.shields.io/badge/In%20review-48-F59E0B?style=for-the-badge" alt="48 in review"/>
   <img src="https://img.shields.io/badge/Closed-9-6B7280?style=for-the-badge" alt="9 closed"/>
 </p>
 
@@ -69,10 +69,20 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (38)
+#### 🔎 In review (48)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18888](https://github.com/projectdiscovery/nuclei-templates/pull/18888) | Fathom exposed panel template (validated against a real local install) |
+| [nuclei-templates #18889](https://github.com/projectdiscovery/nuclei-templates/pull/18889) | Wakapi exposed panel template (validated against a real local install) |
+| [nuclei-templates #18890](https://github.com/projectdiscovery/nuclei-templates/pull/18890) | Organizr exposed panel template (validated against a real local install) |
+| [nuclei-templates #18891](https://github.com/projectdiscovery/nuclei-templates/pull/18891) | MySpeed exposed panel template (validated against a real local install) |
+| [nuclei-templates #18892](https://github.com/projectdiscovery/nuclei-templates/pull/18892) | Shaarli exposed panel template (validated against a real local install) |
+| [nuclei-templates #18894](https://github.com/projectdiscovery/nuclei-templates/pull/18894) | CVE-2026-9020 — Simple User Registration unauthenticated privilege escalation (lab-validated) |
+| [Cortex-Analyzers #1612](https://github.com/TheHive-Project/Cortex-Analyzers/pull/1612) | IP2Location analyzer for Cortex (mocked tests) |
+| [CrowdSec hub #2095](https://github.com/crowdsecurity/hub/pull/2095) | rsyslog repeated-message unwrap (fixes #2005) |
+| [MISP/misp-galaxy #1401](https://github.com/MISP/misp-galaxy/pull/1401) | Lunex Stealer cluster entry |
+| [MISP/misp-galaxy #1402](https://github.com/MISP/misp-galaxy/pull/1402) | PhantomPulse RAT cluster entry |
 | [Splunk security_content #4550](https://github.com/splunk/security_content/pull/4550) | Fix Kubernetes Suspicious Image Pulling allowlist checking pod name instead of image (fixes #4544) |
 | [CrowdSec hub #2092](https://github.com/crowdsecurity/hub/pull/2092) | auditd: include command arguments in auditd-postexploit-rm alerts (fixes #2067) |
 | [nuclei-templates #18869](https://github.com/projectdiscovery/nuclei-templates/pull/18869) | Homepage exposed panel template (validated against a real local install) |
