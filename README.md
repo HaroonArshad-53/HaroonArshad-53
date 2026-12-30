@@ -24,23 +24,24 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 ### 🚀 Open source — the 100-PR road
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Submitted-84-38BDF8?style=for-the-badge" alt="84 submitted"/>
-  <img src="https://img.shields.io/badge/Merged-30-22C55E?style=for-the-badge" alt="30 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-44-F59E0B?style=for-the-badge" alt="44 in review"/>
+  <img src="https://img.shields.io/badge/Submitted-94-38BDF8?style=for-the-badge" alt="94 submitted"/>
+  <img src="https://img.shields.io/badge/Merged-31-22C55E?style=for-the-badge" alt="31 merged"/>
+  <img src="https://img.shields.io/badge/In%20review-53-F59E0B?style=for-the-badge" alt="53 in review"/>
   <img src="https://img.shields.io/badge/Closed-10-6B7280?style=for-the-badge" alt="10 closed"/>
 </p>
 
 ```
 Road to 100 merged upstream PRs
-[██████░░░░░░░░░░░░░░] 30% — 30 merged · 70 to go
+[██████░░░░░░░░░░░░░░] 31% — 31 merged · 69 to go
 ```
 
 Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content · CrowdSec hub · Prowler · Velociraptor · MISP** — detection content I can prove in a lab, not guesswork.
 
-#### ✅ Merged (30)
+#### ✅ Merged (31)
 
 | PR | What it is |
 |----|------------|
+| [Velociraptor-docs #1404](https://github.com/Velocidex/velociraptor-docs/pull/1404) | RPM server packages for multi-frontend deployments + `--output` description fix (verified with the real v0.77.6 binary) |
 | [nuclei-templates #18840](https://github.com/projectdiscovery/nuclei-templates/pull/18840) | LubeLogger exposed panel template (validated against a real local install) |
 | [nuclei-templates #18842](https://github.com/projectdiscovery/nuclei-templates/pull/18842) | Quickwit exposed panel template (validated against a real local install) |
 | [nuclei-templates #18843](https://github.com/projectdiscovery/nuclei-templates/pull/18843) | Warpgate exposed panel template (validated against a real local install) |
@@ -72,10 +73,19 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (44)
+#### 🔎 In review (53)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18903](https://github.com/projectdiscovery/nuclei-templates/pull/18903) | Kirby exposed panel template (validated against a real local install) |
+| [nuclei-templates #18904](https://github.com/projectdiscovery/nuclei-templates/pull/18904) | Stash exposed panel template (validated against a real local install) |
+| [nuclei-templates #18905](https://github.com/projectdiscovery/nuclei-templates/pull/18905) | TheHive exposed panel template (validated against the official frontend) |
+| [nuclei-templates #18906](https://github.com/projectdiscovery/nuclei-templates/pull/18906) | Mailcow exposed panel template (validated against a real local install) |
+| [nuclei-templates #18907](https://github.com/projectdiscovery/nuclei-templates/pull/18907) | Teable exposed panel template (validated against a real local install) |
+| [nuclei-templates #18908](https://github.com/projectdiscovery/nuclei-templates/pull/18908) | WikiDocs exposed panel template (validated against a real local install) |
+| [Splunk security_content #4554](https://github.com/splunk/security_content/pull/4554) | Reduce noise in Windows Deleted Registry detection by matching suspicious process paths (fixes #4420) |
+| [CrowdSec hub #2098](https://github.com/crowdsecurity/hub/pull/2098) | navidrome-logs: include Subsonic API auth errors (fixes #1834) |
+| [Cortex-Analyzers #1614](https://github.com/TheHive-Project/Cortex-Analyzers/pull/1614) | Fix JA4_FoxIO analyzer after JA4DB public download retirement (fixes #1467) |
 | [nuclei-templates #18888](https://github.com/projectdiscovery/nuclei-templates/pull/18888) | Fathom exposed panel template (validated against a real local install) |
 | [nuclei-templates #18889](https://github.com/projectdiscovery/nuclei-templates/pull/18889) | Wakapi exposed panel template (validated against a real local install) |
 | [nuclei-templates #18890](https://github.com/projectdiscovery/nuclei-templates/pull/18890) | Organizr exposed panel template (validated against a real local install) |
