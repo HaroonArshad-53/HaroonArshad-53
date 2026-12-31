@@ -24,9 +24,9 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 ### 🚀 Open source — the 100-PR road
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Submitted-94-38BDF8?style=for-the-badge" alt="94 submitted"/>
+  <img src="https://img.shields.io/badge/Submitted-104-38BDF8?style=for-the-badge" alt="104 submitted"/>
   <img src="https://img.shields.io/badge/Merged-32-22C55E?style=for-the-badge" alt="32 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-52-F59E0B?style=for-the-badge" alt="52 in review"/>
+  <img src="https://img.shields.io/badge/In%20review-62-F59E0B?style=for-the-badge" alt="62 in review"/>
   <img src="https://img.shields.io/badge/Closed-10-6B7280?style=for-the-badge" alt="10 closed"/>
 </p>
 
@@ -74,10 +74,20 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (52)
+#### 🔎 In review (62)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #18912](https://github.com/projectdiscovery/nuclei-templates/pull/18912) | Podgrab exposed panel template (validated against a real local install) |
+| [nuclei-templates #18913](https://github.com/projectdiscovery/nuclei-templates/pull/18913) | FileBrowser Quantum exposed panel template (validated against a real local install) |
+| [nuclei-templates #18914](https://github.com/projectdiscovery/nuclei-templates/pull/18914) | HFS exposed panel template (validated against a real local install) |
+| [nuclei-templates #18915](https://github.com/projectdiscovery/nuclei-templates/pull/18915) | Vigil detection template (validated against a real local install) |
+| [nuclei-templates #18916](https://github.com/projectdiscovery/nuclei-templates/pull/18916) | Medama exposed panel template (validated against a real local install) |
+| [nuclei-templates #18917](https://github.com/projectdiscovery/nuclei-templates/pull/18917) | Fenrus exposed panel template (validated against a real local install) |
+| [Splunk security_content #4556](https://github.com/splunk/security_content/pull/4556) | Fix Kubernetes creation detections missing server-side apply creations (fixes #4543) |
+| [Splunk security_content #4557](https://github.com/splunk/security_content/pull/4557) | Match privileged and hostNetwork pods in requestObject.spec (fixes #4542) |
+| [in-toto #972](https://github.com/in-toto/in-toto/pull/972) | Document generating key files with OpenSSL (fixes #662) |
+| [coreruleset #5066](https://github.com/coreruleset/coreruleset/pull/5066) | Inspect REQUEST_FILENAME in rules 930120 and 932160 (fixes #5014) |
 | [nuclei-templates #18903](https://github.com/projectdiscovery/nuclei-templates/pull/18903) | Kirby exposed panel template (validated against a real local install) |
 | [nuclei-templates #18904](https://github.com/projectdiscovery/nuclei-templates/pull/18904) | Stash exposed panel template (validated against a real local install) |
 | [nuclei-templates #18905](https://github.com/projectdiscovery/nuclei-templates/pull/18905) | TheHive exposed panel template (validated against the official frontend) |
@@ -106,7 +116,6 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #18874](https://github.com/projectdiscovery/nuclei-templates/pull/18874) | ActivityWatch exposed panel template (validated against a real local install) |
 | [nuclei-templates #18875](https://github.com/projectdiscovery/nuclei-templates/pull/18875) | MediaWiki detection template (validated against a real local install) |
 | [nuclei-templates #18876](https://github.com/projectdiscovery/nuclei-templates/pull/18876) | listmonk exposed panel template (validated against a real local install) |
-|----|------------|
 | [nuclei-templates #18839](https://github.com/projectdiscovery/nuclei-templates/pull/18839) | Ryot exposed panel template (validated against a real local install) |
 | [nuclei-templates #18844](https://github.com/projectdiscovery/nuclei-templates/pull/18844) | Parca exposed panel template (validated against a real local install) |
 | [nuclei-templates #18644](https://github.com/projectdiscovery/nuclei-templates/pull/18644) | oauth2-proxy exposed panel template (validated against a real local install) |
