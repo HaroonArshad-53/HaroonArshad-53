@@ -24,9 +24,9 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 ### 🚀 Open source — the 100-PR road
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Submitted-104-38BDF8?style=for-the-badge" alt="104 submitted"/>
+  <img src="https://img.shields.io/badge/Submitted-114-38BDF8?style=for-the-badge" alt="114 submitted"/>
   <img src="https://img.shields.io/badge/Merged-33-22C55E?style=for-the-badge" alt="33 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-61-F59E0B?style=for-the-badge" alt="61 in review"/>
+  <img src="https://img.shields.io/badge/In%20review-71-F59E0B?style=for-the-badge" alt="71 in review"/>
   <img src="https://img.shields.io/badge/Closed-10-6B7280?style=for-the-badge" alt="10 closed"/>
 </p>
 
@@ -75,10 +75,20 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (61)
+#### 🔎 In review (71)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #19010](https://github.com/projectdiscovery/nuclei-templates/pull/19010) | Calibre-Web exposed panel template (validated against a real local install) |
+| [nuclei-templates #19011](https://github.com/projectdiscovery/nuclei-templates/pull/19011) | CVE-2026-148824 — AliNext unauthenticated local file inclusion (lab-validated, patched version silent) |
+| [nuclei-templates #19012](https://github.com/projectdiscovery/nuclei-templates/pull/19012) | ErsatzTV exposed panel template (validated against a real local install) |
+| [nuclei-templates #19013](https://github.com/projectdiscovery/nuclei-templates/pull/19013) | PiGallery2 exposed panel template (validated against a real local install) |
+| [nuclei-templates #19014](https://github.com/projectdiscovery/nuclei-templates/pull/19014) | Lychee exposed panel template (validated against a real local install) |
+| [nuclei-templates #19015](https://github.com/projectdiscovery/nuclei-templates/pull/19015) | XBackBone exposed panel template (validated against a real local install) |
+| [nuclei-templates #19016](https://github.com/projectdiscovery/nuclei-templates/pull/19016) | Shlink exposed panel template (validated against a real local install) |
+| [nuclei-templates #19018](https://github.com/projectdiscovery/nuclei-templates/pull/19018) | Kutt exposed panel template (validated against a real local install) |
+| [Cortex-Analyzers #1627](https://github.com/TheHive-Project/Cortex-Analyzers/pull/1627) | Dralvia phishing analyzer for Cortex (fixes #1595) |
+| [CrowdSec hub #2105](https://github.com/crowdsecurity/hub/pull/2105) | Virtual patch for CVE-2026-125615 Movable Type mt-wizard.cgi RCE (live AppSec validated) |
 | [nuclei-templates #18912](https://github.com/projectdiscovery/nuclei-templates/pull/18912) | Podgrab exposed panel template (validated against a real local install) |
 | [nuclei-templates #18913](https://github.com/projectdiscovery/nuclei-templates/pull/18913) | FileBrowser Quantum exposed panel template (validated against a real local install) |
 | [nuclei-templates #18914](https://github.com/projectdiscovery/nuclei-templates/pull/18914) | HFS exposed panel template (validated against a real local install) |
