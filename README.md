@@ -24,9 +24,9 @@ I'm a Police Communication Officer at **Punjab Safe Cities Authority (PSCA)** in
 ### 🚀 Open source — the 100-PR road
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Submitted-114-38BDF8?style=for-the-badge" alt="114 submitted"/>
+  <img src="https://img.shields.io/badge/Submitted-124-38BDF8?style=for-the-badge" alt="124 submitted"/>
   <img src="https://img.shields.io/badge/Merged-33-22C55E?style=for-the-badge" alt="33 merged"/>
-  <img src="https://img.shields.io/badge/In%20review-71-F59E0B?style=for-the-badge" alt="71 in review"/>
+  <img src="https://img.shields.io/badge/In%20review-81-F59E0B?style=for-the-badge" alt="81 in review"/>
   <img src="https://img.shields.io/badge/Closed-10-6B7280?style=for-the-badge" alt="10 closed"/>
 </p>
 
@@ -75,10 +75,20 @@ Contributing to **nuclei-templates · SigmaHQ/sigma · Splunk security_content �
 | [nuclei-templates #17770](https://github.com/projectdiscovery/nuclei-templates/pull/17770) | Crafty Controller exposed login panel template (lab-validated against the real app from source) |
 | [nuclei-templates #17774](https://github.com/projectdiscovery/nuclei-templates/pull/17774) | CVE-2026-104798 — My Calendar unauthenticated privilege escalation via shortcode function dispatch (lab-validated, print_r proof) |
 
-#### 🔎 In review (71)
+#### 🔎 In review (81)
 
 | PR | What it is |
 |----|------------|
+| [nuclei-templates #19030](https://github.com/projectdiscovery/nuclei-templates/pull/19030) | ArchiveBox exposed panel template (validated against a real local install) |
+| [nuclei-templates #19031](https://github.com/projectdiscovery/nuclei-templates/pull/19031) | Solidtime exposed panel template (validated against a real local install) |
+| [nuclei-templates #19032](https://github.com/projectdiscovery/nuclei-templates/pull/19032) | Tdarr exposed panel template (validated against a real local install) |
+| [nuclei-templates #19033](https://github.com/projectdiscovery/nuclei-templates/pull/19033) | Baby Buddy exposed panel template (validated against a real local install) |
+| [nuclei-templates #19034](https://github.com/projectdiscovery/nuclei-templates/pull/19034) | FitTrackee exposed panel template (validated against a real local install) |
+| [nuclei-templates #19035](https://github.com/projectdiscovery/nuclei-templates/pull/19035) | Kolibri exposed panel template (validated against a real local install) |
+| [nuclei-templates #19036](https://github.com/projectdiscovery/nuclei-templates/pull/19036) | EveBox exposed panel template (validated against a real local install) |
+| [nuclei #9424](https://github.com/projectdiscovery/nuclei/pull/9424) | Fix template signature extraction (body digest line) + sibling import resolution (fixes #9240, regression tests) |
+| [Splunk security_content #4560](https://github.com/splunk/security_content/pull/4560) | Bifrost MCP repeated tool authorization denials hunt (fixes #4498) |
+| [Velociraptor-docs #1412](https://github.com/Velocidex/velociraptor-docs/pull/1412) | "Running artifacts in a notebook" walkthrough (fixes #204, verified with the real v0.77.6 binary) |
 | [nuclei-templates #19010](https://github.com/projectdiscovery/nuclei-templates/pull/19010) | Calibre-Web exposed panel template (validated against a real local install) |
 | [nuclei-templates #19011](https://github.com/projectdiscovery/nuclei-templates/pull/19011) | CVE-2026-148824 — AliNext unauthenticated local file inclusion (lab-validated, patched version silent) |
 | [nuclei-templates #19012](https://github.com/projectdiscovery/nuclei-templates/pull/19012) | ErsatzTV exposed panel template (validated against a real local install) |
